@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a2a3c">
+<title>For Astha</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2b3f'/%3E%3Ccircle cx='32' cy='30' r='17' fill='%23ffe6b0'/%3E%3Cpath d='M0 64V46h12v-6h10v8h20V38h12v8h10v18Z' fill='%23d61f69'/%3E%3C/svg%3E">
+<!-- first -->
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="flash"></div>
+<button id="sound" aria-pressed="true" aria-label="Sound"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5Z" fill="currentColor"/><g class="waves"><path d="M15.5 9.2a4 4 0 0 1 0 5.6"/><path d="M18 6.7a7.5 7.5 0 0 1 0 10.6"/></g><path class="mute" d="m16 9.5 5 5m0-5-5 5"/></svg></button>
+
+<div id="moon"><div id="big" aria-hidden="true"></div><div id="small" aria-hidden="true"></div></div>
+<div id="tale" aria-live="polite"><p id="taleA"></p><p id="taleB"></p></div><button id="skip" hidden>Skip to the rooftop</button>
+<p class="sr" id="live" aria-live="polite"></p>
+<div id="slipwrap" hidden><div id="slip" aria-live="polite"></div></div>
+
+<div class="cta" id="cta"><p id="ctaNote" hidden></p><div class="row" id="ctaRow"></div></div>
+<div class="cta" id="ctaDawn"><button id="hold" aria-label="Press and hold to bring up the sun"><svg viewBox="0 0 48 48" fill="none" stroke="#7c1448" stroke-width="4" stroke-linecap="round" aria-hidden="true"><path d="M10 32a14 14 0 0 1 28 0M4 38h40M24 6v6M7 14l4 4M41 14l-4 4"/></svg></button><p>Press and hold to bring up the sun.</p></div>
+
+<section class="room" id="letter" aria-label="Letter">
+  <div class="sheetwrap"><div class="sheet"><figure class="photo"><img id="snap" alt="The two of us"><span id="cap"></span></figure><h2 id="dear"></h2><div id="words"></div><figure class="photo clip" id="clip"><div id="clipPic"></div><span id="clipCap"></span></figure></div></div>
+  <div class="after"><span class="tagwrap"><button class="tag hot" id="closeLetter">One more thing</button></span></div>
+</section>
+
+<section id="leave" aria-label="Leave it in 2026" hidden>
+  <div class="lv"><h2 id="leaveHead" aria-live="polite"></h2><p id="leaveSub"></p><div id="slips"></div></div>
+  <div class="lv low" id="wishBox" hidden><input id="wishIn" type="text" maxlength="42" placeholder="Type your wish" aria-label="Your wish for 2027" autocomplete="off" enterkeyhint="done"><span class="tagwrap"><button class="tag hot" id="wishGo">Let it go</button></span></div>
+</section>
+
+<section class="room" id="viewer" aria-label="Photo"><button id="big1" aria-label="Next photo"></button><p id="moreHint"></p><span class="tagwrap"><button class="tag" id="closePic">Close</button></span></section>
+
+<section id="envelope">
+  <div id="paper" aria-hidden="true"></div>
+  <div id="hang"><button class="env float" id="env" aria-label="Open the envelope">
+    <span class="side front"><span class="in">
+      <svg class="mark" viewBox="0 0 150 90" fill="none" stroke="#3b3264" stroke-width="2" aria-hidden="true"><circle cx="45" cy="45" r="33"/><circle cx="45" cy="45" r="23"/><path d="M80 28q10-7 20 0t20 0 20 0M82 40q10-7 20 0t20 0 20 0M82 52q10-7 20 0t20 0 20 0M80 64q10-7 20 0t20 0 20 0"/><text x="45" y="43" font-family="Rozha One,serif" font-size="13" text-anchor="middle" fill="#3b3264" stroke="none">31 DEC</text><text x="45" y="56" font-family="Rozha One,serif" font-size="12" text-anchor="middle" fill="#3b3264" stroke="none">2026</text></svg>
+      <svg class="stamp" viewBox="0 0 100 120" aria-hidden="true"><path id="perf" fill="#fffaf0" style="filter:drop-shadow(0 2px 2px rgba(80,30,20,.4))"/><rect x="11" y="11" width="78" height="98" fill="#c01f63"/><circle cx="50" cy="47" r="35" fill="#e8467f"/><circle cx="50" cy="47" r="27" fill="#ff8a4a"/><circle cx="50" cy="47" r="19" fill="#ffe6b0"/><path d="M11 109V86h10q0-8 4.500-8t4.500 8v-9q0-8 4.500-8t4.500 8v-9q0-8 5-8t5 8q1-9 6-9t0 9q0-8 5-8t5 8v9q0-8 4.500-8t4.500 8v9q0-8 4.500-8t4.500 8h6v23Z" fill="#6a1450"/><path d="M36 92c0-8 3-12 7-13a5.500 5.500 0 1 1 6 0c2 .6 4 2 5 4 1-2 1-3 2-4a5 5 0 1 1 6 1c4 2 5 6 5 12Z" fill="#2b0a28"/><rect x="11" y="91" width="78" height="18" fill="#3f0d38"/><text x="50" y="105" font-family="Rozha One,serif" font-size="13" text-anchor="middle" fill="#ffe6b0">2027</text></svg>
+      <span class="addr"><b id="addrName"></b><span id="addrRest"></span></span>
+    </span></span>
+    <span class="side back"><span class="liner"></span><span class="ray"></span><span id="pop"></span>
+      <svg class="pocket" viewBox="0 0 300 198" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="pk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0dc"/><stop offset="1" stop-color="#eec9a2"/></linearGradient></defs><path d="M0 4 158 112 0 198Z" fill="#edc7a1"/><path d="M300 4 142 112 300 198Z" fill="#f2d0ad"/><path d="M0 4 148 105M300 4 152 105" stroke="#fff3e0" stroke-width="1.2" fill="none" opacity=".8"/><path d="M0 198 138 92q12-9 24 0L300 198Z" fill="url(#pk)" style="filter:drop-shadow(0 -2px 3px rgba(110,50,30,.34))"/><path d="M0 198 138 92q12-9 24 0L300 198" fill="none" stroke="#fff8ea" stroke-width="1.1" opacity=".85"/></svg>
+      <span class="flapshade"></span>
+      <span class="flap"><b class="o"></b><b class="i"></b></span>
+      <span class="seal l"><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#b3164f" d="M50 3c9 0 11 6 19 8s15 0 20 8 1 13 4 21 7 11 4 20-10 9-14 16-4 14-13 17-13-2-21-1-13 6-21 2-7-11-13-17S3 69 2 59s6-12 7-20-2-15 4-22 14-4 21-7 8-7 16-7Z"/><circle cx="50" cy="50" r="33" fill="#c9205f"/><circle cx="50" cy="50" r="33" fill="none" stroke="#8d0f3d" stroke-width="2.500"/><path d="M50 69C35 58 29 50 30 41c1-9 14-12 20-2 6-10 19-7 20 2 1 9-5 17-20 28Z" fill="#a01248"/><path d="M50 67C36 57 31 50 32 43c1-7 12-10 18 0 6-10 17-7 18 0 1 7-4 14-18 24Z" fill="#dd3b77"/></svg></span><span class="seal r"><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#b3164f" d="M50 3c9 0 11 6 19 8s15 0 20 8 1 13 4 21 7 11 4 20-10 9-14 16-4 14-13 17-13-2-21-1-13 6-21 2-7-11-13-17S3 69 2 59s6-12 7-20-2-15 4-22 14-4 21-7 8-7 16-7Z"/><circle cx="50" cy="50" r="33" fill="#c9205f"/><circle cx="50" cy="50" r="33" fill="none" stroke="#8d0f3d" stroke-width="2.500"/><path d="M50 69C35 58 29 50 30 41c1-9 14-12 20-2 6-10 19-7 20 2 1 9-5 17-20 28Z" fill="#a01248"/><path d="M50 67C36 57 31 50 32 43c1-7 12-10 18 0 6-10 17-7 18 0 1 7-4 14-18 24Z" fill="#dd3b77"/></svg></span>
+    </span>
+  </button></div>
+  <p id="openHint" role="status"></p>
+</section>
+<!-- paper -->
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

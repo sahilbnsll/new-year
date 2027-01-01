@@ -1,0 +1,23 @@
+{
+  "name": "for-astha-3d",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173"
+  },
+  "dependencies": {
+    "@fontsource/kalam": "^6.0.0",
+    "gsap": "^3.15.1",
+    "postprocessing": "^6.39.7",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@fontsource/rozha-one": "^6.0.0",
+    "opentype.js": "^2.0.2",
+    "vite": "^8.4.6",
+    "wawoff2": "^2.0.1"
+  }
+}
